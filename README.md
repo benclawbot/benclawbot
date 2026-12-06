@@ -118,6 +118,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+- **[Slingshot Siege](https://github.com/benclawbot/Slingshot-siege)** — Pixel-art physics-based siege roguelite with creature abilities, fortress destruction, conquest, and responsive mobile gameplay.
 - **[Whitefall](https://github.com/benclawbot/Whitefall)** — 3D alpine skiing and snowboarding on Mont Verdan, with an interactive drop map and aerial combos ([ChatGPT Site, owner access](https://whitefall.benclawbot.chatgpt.site/)).
 - **[Salt Meadow](https://github.com/benclawbot/Meadows)** — Meditative 3D flight game through a tidal meadow, where each flower adds color to your petal trail and a note to the chamber score ([open the game](https://salt-meadow-drift.benclawbot.chatgpt.site)).
 - **[Tie Breaker](https://github.com/benclawbot/Tiebreaker)** — Browser tennis game with keyboard and touch controls ([play online](https://tie-breaker.benclawbot.chatgpt.site/)).
