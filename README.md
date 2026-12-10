@@ -75,6 +75,8 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Markets, Forecasting & Research
 
+- **[TradeIt](https://tradeit.benclawbot.chatgpt.site/)**: A mobile-first charting workspace for stocks, currencies, and crypto, with drawing tools and TradingView watchlist imports.
+
 - **[Claude-trading-bot](https://github.com/benclawbot/Claude-trading-bot)** — Multi-strategy BTC/USDT trading bot with backtesting and a monitoring dashboard.
 - **[liquidity-pulse](https://github.com/benclawbot/liquidity-pulse)** — Market-intelligence dashboard for liquidity flows across crypto, equities, and macro.
 - **[rangeboss](https://github.com/benclawbot/rangebot)** — Hyperliquid price-level monitor with charting and Telegram alerts, without trade execution.
