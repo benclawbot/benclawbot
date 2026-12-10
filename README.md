@@ -1,6 +1,6 @@
 # Welcome to my GitHub page 
 
-I build and explore **AI agents**, **developer tools**, **productivity software**, and **local-first apps**. This is a map of my public GitHub projects, including original builds, experiments, and forks.
+I build and explore **AI agents**, **developer tools**, **productivity software**, and **local-first apps**. This is a map of my public GitHub projects and playable browser games, including original builds, experiments, and forks.
 
 **Public repositories · 9 project categories + forks**
 
@@ -118,8 +118,10 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+- **[Apex World Circuit](https://apex-world-circuit.benclawbot.chatgpt.site)** — Racing simulator with 24 circuits, F1, Le Mans and GT3 cars, and mobile tilt steering.
+- **[Prism Strike](https://prism-descent.benclawbot.chatgpt.site)** — Arcade aerial shooter with 11 missions, branching upgrades, and four difficulty settings.
 - **[Slingshot Siege](https://github.com/benclawbot/Slingshot-siege)** — Pixel-art physics-based siege roguelite with creature abilities, fortress destruction, conquest, and responsive mobile gameplay.
-- **[Whitefall](https://github.com/benclawbot/Whitefall)** — 3D alpine skiing and snowboarding on Mont Verdan, with an interactive drop map and aerial combos ([ChatGPT Site, owner access](https://whitefall.benclawbot.chatgpt.site/)).
+- **[Whitefall](https://github.com/benclawbot/Whitefall)** — 3D alpine skiing and snowboarding on Mont Verdan, with an interactive drop map and aerial combos ([play online](https://whitefall.benclawbot.chatgpt.site)).
 - **[Salt Meadow](https://github.com/benclawbot/Meadows)** — Meditative 3D flight game through a tidal meadow, where each flower adds color to your petal trail and a note to the chamber score ([open the game](https://salt-meadow-drift.benclawbot.chatgpt.site)).
 - **[Tie Breaker](https://github.com/benclawbot/Tiebreaker)** — Browser tennis game with keyboard and touch controls ([play online](https://tie-breaker.benclawbot.chatgpt.site/)).
 - **[Lawn Defense](https://github.com/benclawbot/Plant-vs-zombies)** — Plants vs. Zombies-inspired browser game ([play online](https://lawn-defense-thomas.benclawbot.chatgpt.site/)), hosted on ChatGPT Sites.
