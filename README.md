@@ -121,6 +121,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 ## Games, Simulations & Engineering Experiments
 
 - **[Apex World Circuit](https://apex-world-circuit.benclawbot.chatgpt.site)** — Racing simulator with 24 circuits, F1, Le Mans and GT3 cars, and mobile tilt steering.
+- **[Rosso Corsa](https://rosso-corsa.benclawbot.chatgpt.site)** — F40-inspired time attack on two original circuits, with cockpit view and mobile controls.
 - **[Prism Strike](https://prism-descent.benclawbot.chatgpt.site)** — Arcade aerial shooter with 11 missions, branching upgrades, and four difficulty settings.
 - **[Slingshot Siege](https://github.com/benclawbot/Slingshot-siege)** — Pixel-art physics-based siege roguelite with creature abilities, fortress destruction, conquest, and responsive mobile gameplay.
 - **[Whitefall](https://github.com/benclawbot/Whitefall)** — 3D alpine skiing and snowboarding on Mont Verdan, with an interactive drop map and aerial combos ([play online](https://whitefall.benclawbot.chatgpt.site)).
