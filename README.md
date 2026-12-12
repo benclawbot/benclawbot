@@ -81,7 +81,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 - **[liquidity-pulse](https://github.com/benclawbot/liquidity-pulse)** — Market-intelligence dashboard for liquidity flows across crypto, equities, and macro.
 - **[rangeboss](https://github.com/benclawbot/rangebot)** — Hyperliquid price-level monitor with charting and Telegram alerts, without trade execution.
 - **[future-scope-v5](https://github.com/benclawbot/future-scope-v5)** — Evidence-grounded forecasting workspace with calibrated probability scenarios.
-- **[Faultlight](https://github.com/benclawbot/faultlight)**: A folding Pacific map and three regional depth profiles trace 23,562 earthquakes in the USGS catalog from 1976 to 2025.
+- **[Faultlight](https://github.com/benclawbot/faultlight)**: An interactive lapis globe opens into three depth sections from 23,562 USGS earthquake records.
 - **[reach-atlas](https://github.com/benclawbot/reach-atlas)** — Offline US travel-reachability maps comparing road, rail, and air travel.
 - **[inverse-design-tool](https://github.com/benclawbot/inverse-design-tool)** — Simulation tool that searches for minimal rules producing desired emergent behavior.
 
