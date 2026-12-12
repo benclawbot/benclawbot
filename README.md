@@ -121,6 +121,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+- **[Little Leaps](https://little-leaps-trails.benclawbot.chatgpt.site)** — A side-scrolling platformer with nine stages. Glide as a mouse, spring from mushrooms as a frog, and dash across the Atlantic as a puffin.
 - **[Apex World Circuit](https://apex-world-circuit.benclawbot.chatgpt.site)** — Racing simulator with 24 circuits, F1, Le Mans and GT3 cars, and mobile tilt steering.
 - **[Rosso Corsa](https://github.com/benclawbot/rosso-corsa)** — F40-inspired time attack on four original circuits, with cockpit view and mobile controls ([play online](https://rosso-corsa.benclawbot.chatgpt.site)).
 - **[Prism Strike](https://prism-descent.benclawbot.chatgpt.site)** — Arcade aerial shooter with 11 missions, branching upgrades, and four difficulty settings.
