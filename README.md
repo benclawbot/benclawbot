@@ -107,6 +107,8 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Desktop, Media & Creative Tools
 
+- **[D-DJ](https://github.com/benclawbot/d-dj)** — Two-deck DJ station with stacked waveforms, beat matching, a licensed techno crate, and local MP3s. [Open D-DJ](https://d-dj.benclawbot.chatgpt.site/).
+
 - **[Pressure Deck](https://github.com/benclawbot/pressure-deck)** — Phone-first techno instrument with a 16-step sequencer, live knobs and pads, a mic sampler, and a loop station. [Play the deck](https://pressure-deck.benclawbot.chatgpt.site/).
 
 - **[Bloom_Omarchy](https://github.com/benclawbot/Bloom_Omarchy)** — Immersive Omarchy desktop environments with saved workspaces and visible AI sessions.
