@@ -1,3 +1,13 @@
+# The Project House
+
+[![Enter The Project House: four galleries for @benclawbot’s public projects](https://raw.githubusercontent.com/benclawbot/project-house/main/dist/assets/atrium.webp)](https://project-house.benclawbot.chatgpt.site/)
+
+**[Open the interactive portfolio](https://project-house.benclawbot.chatgpt.site/)** · [Search all projects](https://project-house.benclawbot.chatgpt.site/#/find) · [Portfolio source](https://github.com/benclawbot/project-house)
+
+[AI & developer tools](https://project-house.benclawbot.chatgpt.site/#/ai) · [Games & simulations](https://project-house.benclawbot.chatgpt.site/#/games) · [Creative tools](https://project-house.benclawbot.chatgpt.site/#/creative) · [Markets & research](https://project-house.benclawbot.chatgpt.site/#/research)
+
+---
+
 # Welcome to my GitHub page 
 
 I build and explore **AI agents**, **developer tools**, **productivity software**, and **local-first apps**. This is a map of my public GitHub projects and playable browser games, including original builds, experiments, and forks.
