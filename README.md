@@ -135,6 +135,8 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+- **[BLACKGLASS · Range 04](https://github.com/benclawbot/blackglass-fps)** — A bodycam FPS with breakaway walls and a drone extraction mission. [Play BLACKGLASS](https://blackglass-fps.benclawbot.chatgpt.site/).
+
 - **[Afterlight · The Last Bathhouse](https://github.com/benclawbot/afterlight-bathhouse)** — A first-person lighting study in a derelict bathhouse. [Walk through Afterlight](https://afterlight-bathhouse.benclawbot.chatgpt.site/).
 
 - **[Little Leaps](https://little-leaps-trails.benclawbot.chatgpt.site)** — A side-scrolling platformer with nine stages. Glide as a mouse, spring from mushrooms as a frog, and dash across the Atlantic as a puffin.
