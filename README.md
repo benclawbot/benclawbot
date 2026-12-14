@@ -135,6 +135,10 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+[![White Silt: a snowbound quarry at the opening of the game](https://raw.githubusercontent.com/benclawbot/blackglass-white-silt/main/docs/white-silt.jpg)](https://blackglass-white-silt.benclawbot.chatgpt.site/)
+
+- **[BLACKGLASS · White Silt](https://github.com/benclawbot/blackglass-white-silt)** — A first-person browser game set in an abandoned winter quarry, with touch controls for phones. [Play White Silt](https://blackglass-white-silt.benclawbot.chatgpt.site/).
+
 - **[Afterlight · The Last Bathhouse](https://github.com/benclawbot/afterlight-bathhouse)** — A first-person lighting study in a derelict bathhouse. [Walk through Afterlight](https://afterlight-bathhouse.benclawbot.chatgpt.site/).
 
 - **[Little Leaps](https://little-leaps-trails.benclawbot.chatgpt.site)** — A side-scrolling platformer with nine stages. Glide as a mouse, spring from mushrooms as a frog, and dash across the Atlantic as a puffin.
