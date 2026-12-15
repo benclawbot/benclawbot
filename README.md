@@ -135,6 +135,8 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+- **Rift Rush** — A four-fighter arcade game with air juggles, super moves, local versus, and joystick support. [Play](https://rift-rush.benclawbot.chatgpt.site/) · [Source](https://github.com/benclawbot/rift-rush)
+
 [![White Silt: a snowbound quarry at the opening of the game](https://raw.githubusercontent.com/benclawbot/blackglass-white-silt/main/docs/white-silt.jpg)](https://blackglass-white-silt.benclawbot.chatgpt.site/)
 
 - **[BLACKGLASS · White Silt](https://github.com/benclawbot/blackglass-white-silt)** — A first-person browser game set in an abandoned winter quarry, with touch controls for phones. [Play White Silt](https://blackglass-white-silt.benclawbot.chatgpt.site/).
