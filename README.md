@@ -135,6 +135,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+- **Night Courier**: A one-thumb orbital arcade game. Catch moons and sling through 15 delivery rings across three sectors. [Play](https://night-courier.benclawbot.chatgpt.site/) · [Source](https://github.com/benclawbot/night-courier)
 - **Rift Rush** — A four-fighter arcade game with air juggles, super moves, local versus, and joystick support. [Play](https://rift-rush.benclawbot.chatgpt.site/) · [Source](https://github.com/benclawbot/rift-rush)
 
 [![White Silt: a snowbound quarry at the opening of the game](https://raw.githubusercontent.com/benclawbot/blackglass-white-silt/main/docs/white-silt.jpg)](https://blackglass-white-silt.benclawbot.chatgpt.site/)
