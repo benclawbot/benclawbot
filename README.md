@@ -97,6 +97,8 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Mobile Apps, Files & Sharing
 
+- **[CMF D395 Directions](https://github.com/benclawbot/cmf-d395-directions)**: A desktop navigation display, Android Maps input and a read-only Windows Bluetooth visibility check for the original Watch Pro. A development lab, not installable watch firmware.
+
 - **[android_app_factory](https://github.com/benclawbot/android_app_factory)** — AI-powered generator of Kotlin and Jetpack Compose Android projects.
 - **[CMF-flow-engine](https://github.com/benclawbot/CMF-flow-engine)** — Android flow-and-fatigue companion with check-ins and contextual recommendations.
 - **[dropsync-pwa](https://github.com/benclawbot/dropsync-pwa)** — Browser-based two-way sync between Android folders and Dropbox.
