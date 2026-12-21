@@ -139,6 +139,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 ## Games, Simulations & Engineering Experiments
 
+- **[Long Range FPV](https://long-range-fpv.benclawbot.chatgpt.site/)** — Fly an FPV drone from snowy ridges to the surf at Crescent Bay. Pick a launch point, tune your controls and save three flight setups. [View in The Project House](https://project-house.benclawbot.chatgpt.site/#/games/long-range-fpv)
 - **Riftboard Chess**: A phone-first 3D chess duel between a space-opera order and a voxel kingdom. [Play online](https://riftboard-chess.benclawbot.chatgpt.site/) · [Source](https://github.com/benclawbot/riftboard-chess)
 - **Night Courier**: A one-thumb orbital arcade game. Catch moons and sling through 15 delivery rings across three sectors. [Play](https://night-courier.benclawbot.chatgpt.site/) · [Source](https://github.com/benclawbot/night-courier)
 - **Rift Rush** — A four-fighter arcade game with air juggles, super moves, local versus, and joystick support. [Play](https://rift-rush.benclawbot.chatgpt.site/) · [Source](https://github.com/benclawbot/rift-rush)
