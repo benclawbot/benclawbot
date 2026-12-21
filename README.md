@@ -110,6 +110,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 ## Desktop, Media & Creative Tools
 
 - **[D-DJ](https://github.com/benclawbot/d-dj)** — Two-deck DJ station with stacked waveforms, beat matching, a licensed techno crate, and local MP3s. [Open D-DJ](https://d-dj.benclawbot.chatgpt.site/).
+- **[Loop Foundry](https://github.com/benclawbot/loop-foundry)** — Phone-first multitrack loop station with touch pads and knobs, microphone recording, and MP3 mix export. [Open Loop Foundry](https://loop-foundry.benclawbot.chatgpt.site/).
 
 - **[Pressure Deck](https://github.com/benclawbot/pressure-deck)** — Phone-first techno instrument with a 16-step sequencer, live knobs and pads, a mic sampler, and a loop station. [Play the deck](https://pressure-deck.benclawbot.chatgpt.site/).
 
