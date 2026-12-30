@@ -169,6 +169,7 @@ I build and explore **AI agents**, **developer tools**, **productivity software*
 
 Repositories based on other open-source projects, kept separate from the original projects above.
 
+- **[YouBlood](https://github.com/benclawbot/YouBlood)** — A [Bloodify](https://github.com/awesamarth/bloodify) fork for YouTube playlists, with a personal library, queue and visualizer. [Open YouBlood](https://youblood.benclawbot.chatgpt.site/) · [Gallery](https://project-house.benclawbot.chatgpt.site/#/creative/youblood).
 - **[context-mode](https://github.com/benclawbot/context-mode)** — Context-management tooling that reduces information overload in coding-agent sessions.
 - **[deepseek-harness](https://github.com/benclawbot/deepseek-harness)** — Plugin-based agent harness from DeepSeek for extensible coding workflows.
 - **[hermes-agent](https://github.com/benclawbot/hermes-agent)** — Self-improving agent runtime with tools, memory, and multi-platform access.
